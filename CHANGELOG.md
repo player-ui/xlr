@@ -1,3 +1,15 @@
+# 1.1.1-next.0 (Tue Dec 15 2026)
+
+#### 🐛 Bug Fix
+
+- update pnpm min release [#16](https://github.com/player-ui/xlr/pull/16) ([@spentacular](https://github.com/spentacular))
+
+#### Authors: 1
+
+- Spencer Hamm ([@spentacular](https://github.com/spentacular))
+
+---
+
 # 1.1.0 (Wed Sep 23 2026)
 
 #### 🚀 Enhancement
